@@ -45,15 +45,15 @@ Summary : 기본적인 basic metric을 사용해서 k-mean 수행.
 
 ### 약어 
 
-tr : train
-val : validation
-te : test
-cat : category
-n_news : number of news
+tr : train    
+val : validation    
+te : test    
+cat : category    
+n_news : number of news    
 
 ### 사용 환경 
-- ubuntu 20.4
-- docker images : 
+- ubuntu 20.4    
+- docker images :     
 
 
 
