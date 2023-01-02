@@ -2,8 +2,8 @@
 
 **Folder Structure**
 
-root
-├─v01_tfidf    
+root    
+├─v01_tfidf       
 │  │  01_basic_metric_kmean.ipynb    
 │  │      
 │  └─data    
