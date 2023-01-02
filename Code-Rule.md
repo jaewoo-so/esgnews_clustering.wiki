@@ -1,19 +1,14 @@
-- Mainly use *.parquet format in this repository. 
-
-** raw data is hidden => *.csv , *.feather, *.parquet is ignored. (in final step)
-
-
 ### Folder rule 
 
 **Folder Structure**
 
 root
-├─v01_tfidf
-│  │  01_basic_metric_kmean.ipynb
-│  │  
-│  └─data
-└─v02_bert_klue
-    └─data
+├─v01_tfidf    
+│  │  01_basic_metric_kmean.ipynb    
+│  │      
+│  └─data    
+└─v02_bert_klue    
+    └─data    
 
 
 ### File name rule
